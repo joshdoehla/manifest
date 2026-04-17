@@ -1,0 +1,25 @@
+topics:
+  api:
+    files: [docs/api/v2/index.mdx, docs/api/v2/auth.mdx]
+    patterns: [add_api_doc]
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [no_internal_hostnames]
+    history: []
+  authentication:
+    files: [docs/api/v2/auth.mdx]
+    patterns: [add_api_doc]
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [no_internal_hostnames]
+    history: []
+  onboarding:
+    files: [docs/api/v2/index.mdx]
+    patterns: [add_api_doc]
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [no_internal_hostnames]
+    history: []

@@ -1,0 +1,16 @@
+entries:
+  - path: docs/index.md
+    role: doc
+    status: stable
+    description: Handbook landing page with navigation to key engineering topics
+    topics: [navigation]
+  - path: docs/api/v2/index.mdx
+    role: doc
+    status: draft
+    description: API onboarding overview for version 2 consumers
+    topics: [api, onboarding]
+  - path: docs/api/v2/auth.mdx
+    role: doc
+    status: draft
+    description: Authentication guide for API version 2 clients
+    topics: [api, authentication]

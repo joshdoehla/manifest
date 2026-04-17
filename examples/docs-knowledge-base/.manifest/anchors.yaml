@@ -1,0 +1,11 @@
+anchors:
+  api_overview:
+    document: docs/api/v2/index.mdx
+    heading: API v2 onboarding
+    line: 1
+    topics: [api, onboarding]
+  auth_flow:
+    document: docs/api/v2/auth.mdx
+    heading: Authentication flow
+    line: 1
+    topics: [api, authentication]

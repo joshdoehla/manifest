@@ -1,0 +1,45 @@
+# MANIFEST v1 — https://manifestfile.com/v1/spec.md
+# This file is the primary entrypoint for any agent, LLM, or tool working on this project.
+# Read this first. Verify freshness markers. Consult the retrieval layer if present;
+# otherwise use the declared file map before searching files. Update the manifest
+# when you make changes per the update protocol.
+
+manifest: 1
+
+project:
+  name: Neighborhood Guild Platform
+  id: guild-platform
+  stage: beta
+  updated: 2026-04-17
+  owner: Core Platform
+  repo: https://github.com/example/guild-platform
+
+focus:
+  goal: finish invitations across API and web surfaces
+  files_in_flight:
+    - packages/api/src/api/invitations.ts
+    - packages/web/src/routes/invitations.tsx
+  next: [resend endpoint, cross-tenant rejection test, invitation settings page]
+
+invariants:
+  - id: tenant_isolation
+    rule: no request, query, or mutation may cross tenant boundaries
+    enforce: API data access stays in repository helpers scoped by tenant id
+  - id: append_only_migrations
+    rule: existing migration files are immutable once merged
+    enforce: schema changes land as new numbered migration files only
+
+references:
+  history: .manifest/history.yaml
+
+subprojects:
+  - id: api
+    path: packages/api
+    manifest: packages/api/manifest.yaml
+  - id: web
+    path: packages/web
+    manifest: packages/web/manifest.yaml
+
+freshness:
+  last_sync: 2026-04-17T14:23:00Z
+  invariants_count: 2

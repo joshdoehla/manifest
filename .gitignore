@@ -1,0 +1,6 @@
+.DS_Store
+**/.DS_Store
+
+# Manifest example content is intentional project data and should be committed.
+!examples/
+!examples/**/.manifest/

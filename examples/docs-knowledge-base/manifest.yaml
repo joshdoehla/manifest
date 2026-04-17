@@ -1,0 +1,45 @@
+# MANIFEST v1 — https://manifestfile.com/v1/spec.md
+# This file is the primary entrypoint for any agent, LLM, or tool working on this project.
+# Read this first. Verify freshness markers. Consult the retrieval layer if present;
+# otherwise use the declared file map before searching files. Update the manifest
+# when you make changes per the update protocol.
+
+manifest: 1
+
+project:
+  name: Internal Engineering Handbook
+  id: eng-handbook
+  stage: production
+  updated: 2026-04-17
+  owner: Platform Enablement
+
+stack:
+  format: markdown
+  generator: docusaurus
+  hosting: vercel
+
+focus:
+  goal: migrate the API onboarding section to versioned docs
+  files_in_flight: [docs/api/v2/index.mdx, docs/api/v2/auth.mdx]
+  next: [redirect old wiki links, review glossary terms]
+
+invariants:
+  - id: no_internal_hostnames
+    rule: public-facing pages must not include internal hostnames
+    enforce: link-check CI rejects `*.internal` references
+
+references:
+  file_map: .manifest/files.yaml
+  glossary: .manifest/glossary.yaml
+  patterns: .manifest/patterns.yaml
+  queries: .manifest/queries.yaml
+  index: .manifest/index.yaml
+  custom:
+    anchors: .manifest/anchors.yaml
+
+freshness:
+  last_sync: 2026-04-17T15:10:00Z
+  file_count: 3
+  files_yaml_entries: 3
+  invariants_count: 1
+  index_topics_count: 3

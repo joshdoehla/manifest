@@ -1,0 +1,44 @@
+# MANIFEST v1 — https://manifestfile.com/v1/spec.md
+# This file is the primary entrypoint for any agent, LLM, or tool working on this project.
+# Read this first. Verify freshness markers. Consult the retrieval layer if present;
+# otherwise use the declared file map before searching files. Update the manifest
+# when you make changes per the update protocol.
+
+manifest: 1
+
+project:
+  name: Billing Warehouse Schema
+  id: billing-warehouse
+  stage: beta
+  updated: 2026-04-17
+  owner: Data Platform
+
+stack:
+  database: postgres
+  migration_tool: sqitch
+
+focus:
+  goal: add invoice aging support to the analytics schema
+  files_in_flight: [schema/invoices.sql, migrations/003_invoice_aging.sql]
+  next: [backfill aging buckets, update reporting query docs]
+
+invariants:
+  - id: append_only_migrations
+    rule: merged migration files are never edited in place
+    enforce: new schema work lands in a new numbered migration file
+
+references:
+  file_map: .manifest/files.yaml
+  data_model: .manifest/data_model.yaml
+  patterns: .manifest/patterns.yaml
+  queries: .manifest/queries.yaml
+  index: .manifest/index.yaml
+  custom:
+    tables: .manifest/tables.yaml
+
+freshness:
+  last_sync: 2026-04-17T16:00:00Z
+  file_count: 2
+  files_yaml_entries: 2
+  invariants_count: 1
+  index_topics_count: 2

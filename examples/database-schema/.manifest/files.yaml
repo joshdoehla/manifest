@@ -1,0 +1,11 @@
+entries:
+  - path: schema/invoices.sql
+    role: schema
+    status: stable
+    description: Canonical invoices table definition for reporting and aging
+    topics: [billing, invoices]
+  - path: migrations/003_invoice_aging.sql
+    role: schema
+    status: draft
+    description: Adds invoice aging fields and indexes
+    topics: [billing, invoices]

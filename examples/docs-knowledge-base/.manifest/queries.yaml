@@ -1,0 +1,7 @@
+queries:
+  - query: where should new API auth docs go
+    answer: Add them under docs/api/v2/ and link them from docs/api/v2/index.mdx.
+    related_files: [docs/api/v2/index.mdx, docs/api/v2/auth.mdx]
+    related_patterns: [add_api_doc]
+    related_gotchas: []
+    invariants: [no_internal_hostnames]

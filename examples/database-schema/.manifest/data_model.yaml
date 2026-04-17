@@ -1,0 +1,6 @@
+tables:
+  invoices:
+    fields: [id, customer_id, status, due_at, aging_bucket]
+    absent:
+      - field: card_number
+        reason: payment instruments stay in the PSP, not the warehouse

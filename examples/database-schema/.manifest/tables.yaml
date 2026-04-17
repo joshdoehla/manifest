@@ -1,0 +1,5 @@
+tables:
+  invoices:
+    file: schema/invoices.sql
+    primary_key: id
+    topics: [billing, invoices]

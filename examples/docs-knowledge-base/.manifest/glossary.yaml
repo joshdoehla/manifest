@@ -1,0 +1,5 @@
+terms:
+  canonical_page:
+    def: The single page that owns the current, linkable answer for a topic
+  migration_note:
+    def: A short explanation that tells readers what moved and where it went

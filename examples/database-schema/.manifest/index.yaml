@@ -1,0 +1,17 @@
+topics:
+  billing:
+    files: [schema/invoices.sql, migrations/003_invoice_aging.sql]
+    patterns: [add_migration]
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [append_only_migrations]
+    history: []
+  invoices:
+    files: [schema/invoices.sql, migrations/003_invoice_aging.sql]
+    patterns: [add_migration]
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [append_only_migrations]
+    history: []

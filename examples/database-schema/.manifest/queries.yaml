@@ -1,0 +1,7 @@
+queries:
+  - query: where do invoice field changes belong
+    answer: Update schema/invoices.sql and add a new numbered migration under migrations/.
+    related_files: [schema/invoices.sql, migrations/003_invoice_aging.sql]
+    related_patterns: [add_migration]
+    related_gotchas: []
+    invariants: [append_only_migrations]

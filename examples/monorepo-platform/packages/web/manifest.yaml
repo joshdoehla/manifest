@@ -1,0 +1,37 @@
+# MANIFEST v1 — https://manifestfile.com/v1/spec.md
+# This file is the primary entrypoint for any agent, LLM, or tool working on this project.
+# Read this first. Verify freshness markers. Consult the retrieval layer if present;
+# otherwise use the declared file map before searching files. Update the manifest
+# when you make changes per the update protocol.
+
+manifest: 1
+
+project:
+  name: Guild Platform Web
+  id: guild-web
+  stage: beta
+  updated: 2026-04-17
+  owner: Web Team
+
+stack:
+  languages: [typescript, tsx]
+  framework: react
+
+focus:
+  goal: ship the invitation settings screen
+  files_in_flight: [src/routes/invitations.tsx]
+  next: [empty state, copy refresh]
+
+invariants:
+  - id: tenant_safe_copy
+    rule: UI copy must never imply invitations can cross tenant boundaries
+    enforce: invitation routes read tenant data from scoped loaders only
+
+references:
+  file_map: .manifest/files.yaml
+
+freshness:
+  last_sync: 2026-04-17T14:35:00Z
+  file_count: 1
+  files_yaml_entries: 1
+  invariants_count: 1

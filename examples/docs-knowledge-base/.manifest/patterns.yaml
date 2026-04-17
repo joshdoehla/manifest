@@ -1,0 +1,9 @@
+patterns:
+  - id: add_api_doc
+    when: adding a new API guide
+    how: |
+      1. Add the guide under docs/api/v2/.
+      2. Link it from docs/api/v2/index.mdx.
+      3. Add an anchor entry for major headings.
+    example_files: [docs/api/v2/auth.mdx]
+    topics: [api, onboarding]

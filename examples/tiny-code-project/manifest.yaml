@@ -1,0 +1,47 @@
+# MANIFEST v1 — https://manifestfile.com/v1/spec.md
+# This file is the primary entrypoint for any agent, LLM, or tool working on this project.
+# Read this first. Verify freshness markers. Consult the retrieval layer if present;
+# otherwise use the declared file map before searching files. Update the manifest
+# when you make changes per the update protocol.
+
+manifest: 1
+
+project:
+  name: Link Shortener
+  id: linkshort
+  stage: alpha
+  updated: 2026-04-17
+  owner: Example Team
+  repo: https://github.com/example/linkshort
+
+stack:
+  languages: [typescript]
+  runtime: cloudflare-workers
+  database: kv
+
+focus:
+  goal: add click analytics without collecting PII
+  files_in_flight: [src/analytics.ts]
+  next: [dashboard view, CSV export]
+
+invariants:
+  - id: no_pii_in_kv
+    rule: never store user email, IP, or any identifying value in KV
+    enforce: analytics records a hashed session id only
+
+files:
+  - path: src/index.ts
+    role: entrypoint
+    status: stable
+    description: Worker entry; routes short-code lookups and click tracking
+    topics: [routing, redirects]
+  - path: src/analytics.ts
+    role: lib
+    status: draft
+    description: Records click events with a hashed session identifier
+    topics: [analytics]
+
+freshness:
+  last_sync: 2026-04-17T12:00:00Z
+  file_count: 2
+  invariants_count: 1

@@ -1,0 +1,11 @@
+entries:
+  - path: src/api/invitations.ts
+    role: api
+    status: stable
+    description: Invitation handlers for create and resend flows
+    topics: [invitations, tenants]
+  - path: src/db/repo/invitations.ts
+    role: lib
+    status: stable
+    description: Tenant-scoped invitation persistence helpers
+    topics: [invitations, tenants]

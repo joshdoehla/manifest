@@ -1,0 +1,7 @@
+entries:
+  - date: 2026-04-10
+    kind: decision
+    title: split API and web into package manifests
+    why: different teams need faster, narrower onboarding than a single monorepo-wide file can provide
+    impact: package-level manifests own their own file maps and retrieval layers
+    topics: [architecture, monorepo]

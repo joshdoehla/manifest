@@ -1,0 +1,17 @@
+topics:
+  invitations:
+    files: [src/api/invitations.ts, src/db/repo/invitations.ts]
+    patterns: []
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [tenant_isolation]
+    history: []
+  tenants:
+    files: [src/api/invitations.ts, src/db/repo/invitations.ts]
+    patterns: []
+    gotchas: []
+    external: []
+    concepts: []
+    invariants: [tenant_isolation]
+    history: []

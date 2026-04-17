@@ -1,0 +1,9 @@
+patterns:
+  - id: add_migration
+    when: changing warehouse schema
+    how: |
+      1. Update the canonical schema file under schema/.
+      2. Add a new numbered migration under migrations/.
+      3. Update tables.yaml if table shape changed.
+    example_files: [migrations/003_invoice_aging.sql]
+    topics: [billing, invoices]
