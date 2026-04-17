@@ -8,4 +8,3 @@ Concrete example collections for Manifest v1.
 | [`monorepo-platform`](./monorepo-platform) | `large` | code / monorepo | subprojects, shared invariants, and package-level `.manifest/` detail |
 | [`docs-knowledge-base`](./docs-knowledge-base) | `medium` | documentation / knowledge base | retrieval without `symbols.yaml`, using `references.custom.anchors` |
 | [`database-schema`](./database-schema) | `medium` | database | `data_model.yaml`, query patterns, and `references.custom.tables` |
-

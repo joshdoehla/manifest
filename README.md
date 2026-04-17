@@ -168,20 +168,20 @@ The most distinctive part of the spec. Every entry in every knowledge-layer file
 
 ```mermaid
 flowchart LR
-    subgraph KL[Knowledge Layer entries with topics]
-        F[files.yaml<br/>src/auth/guild.ts<br/>topics: [auth, tenants]]
-        P[patterns.yaml<br/>add_auth_route<br/>topics: [auth, routing]]
-        G[gotchas.yaml<br/>worker_env_at_runtime<br/>topics: [auth, config]]
-        C[concepts.yaml<br/>session<br/>topics: [auth, sessions]]
+    subgraph KL["Knowledge Layer entries with topics"]
+        F["files.yaml<br/>src/auth/guild.ts<br/>topics: auth, tenants"]
+        P["patterns.yaml<br/>add_auth_route<br/>topics: auth, routing"]
+        G["gotchas.yaml<br/>worker_env_at_runtime<br/>topics: auth, config"]
+        C["concepts.yaml<br/>session<br/>topics: auth, sessions"]
     end
 
     KL ==> I
 
-    subgraph IDX[index.yaml — inverted index]
-        I[topic: auth<br/>files: [...]<br/>patterns: [...]<br/>gotchas: [...]<br/>concepts: [...]]
+    subgraph IDX["index.yaml - inverted index"]
+        I["topic: auth<br/>files: ...<br/>patterns: ...<br/>gotchas: ...<br/>concepts: ..."]
     end
 
-    IDX ==> Q[Agent: task mentions &quot;auth&quot;<br/>Load only what&apos;s listed<br/>Skip everything else]
+    IDX ==> Q["Agent task mentions auth<br/>Load only what is listed<br/>Skip everything else"]
 ```
 
 Three files make up the layer:
