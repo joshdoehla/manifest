@@ -850,26 +850,6 @@ It's a public spec at v1.0 with reference implementations. Whether it becomes a 
 
 ---
 
-## Status
-
-- **Spec:** v1.0 — stable
-- **Skill:** drop-in ready
-- **MCP server spec:** complete; reference implementation in progress
-- **Canonical URL:** `https://manifestfile.com/v1/spec.md` — domain registered, site deployment in progress
-- **Reference CLI:** planned
-
-## Roadmap
-
-- [ ] Deploy `manifestfile.com` serving the spec, skill, and MCP spec
-- [ ] Publish JSON Schemas for every detail file
-- [ ] Reference MCP server implementation (TypeScript)
-- [ ] Reference CLI (`manifest init`, `sync`, `verify`, `lint`, `bootstrap-mcp`)
-- [ ] Example collections — one per major domain (code project, database schema, documentation set, asset library)
-- [ ] Integrations — VS Code extension, GitHub Action for `manifest verify` in CI, database-schema linters, documentation-site plugins
-- [ ] Community topic vocabularies — optional taxonomies for common stacks and domains
-
----
-
 ## Contributing
 
 The spec, skill, and MCP spec are the primary artifacts. PRs welcome for:
